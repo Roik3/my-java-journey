@@ -1,20 +1,20 @@
 # Casting 
-## Definition
-Casting means converting one data type into another.
+## Definición
+El casting significa convertir un tipo de dato en otro.
 
-### Widening Casting
-Works because there is no risk of losing information. Java does this automatically.
+### Casting de ampliación
+Funciona porque no hay riesgo de perder información. Java lo hace automáticamente.
 
 ```java
 int myInt = 10;           // 10
-double myDouble = myInt;  // 10.0 (automatic conversion)
+double myDouble = myInt;  // 10.0 (conversión automática)
 ```
 
-### Narrowing Casting 
-This casting must be done manually by placing the target type in parentheses `()` in front of the value.
-This is required because narrowing may result in data loss.
+### Casting de reducción
+Este casting debe hacerse manualmente colocando el tipo de destino entre paréntesis `()` delante del valor.
+Es necesario porque la reducción puede provocar pérdida de datos.
 
 ```java
 double myDouble = 9.28;         // 9.28
-int myInt = (int) myDouble;     // 9 (decimal part is lost)
+int myInt = (int) myDouble;     // 9 (se pierde la parte decimal)
 ```

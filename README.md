@@ -1,64 +1,64 @@
-# My Java Journey
+# Mi viaje en Java
 
-This repository documents my structured learning path in Java programming.
+Este repositorio documenta mi ruta de aprendizaje estructurada en programación Java.
 
-It contains theory notes, code examples, and practical exercises covering core language concepts and object-oriented programming.
+Incluye apuntes teóricos, ejemplos de código y ejercicios prácticos sobre conceptos clave del lenguaje y programación orientada a objetos.
 
-## Purpose
+## Objetivo
 
-- Reinforce Java fundamentals
-- Practice Git and GitHub workflow
-- Build a solid foundation in object-oriented programming
-- Track my progress as a developer
+- Reforzar los fundamentos de Java
+- Practicar el flujo de trabajo con Git y GitHub
+- Construir una base sólida en programación orientada a objetos
+- Seguir mi progreso como desarrollador
 
-## How to Navigate
+## Cómo navegar
 
-Start with the [INDEX](docs/INDEX.md), which contains a complete table of contents with links to all topics.
+Empieza por el [INDEX](docs/INDEX.md), que contiene una tabla de contenidos completa con enlaces a todos los temas.
 
-## Quick Start
+## Inicio rápido
 
-1. Clone the repository:
+1. Clona el repositorio:
 	- `git clone https://github.com/Roik3/my-java-journey.git`
-2. Open the project folder in your editor.
-3. Begin with [INDEX](docs/INDEX.md).
-4. Follow the topics in order from fundamentals to OOP and exceptions.
+2. Abre la carpeta del proyecto en tu editor.
+3. Comienza por [INDEX](docs/INDEX.md).
+4. Sigue los temas en orden, desde fundamentos hasta POO y excepciones.
 
-## Learning Roadmap
+## Ruta de aprendizaje
 
-Core topics included in this journey:
+Temas principales incluidos en este recorrido:
 
-- Basics and introduction
-- Primitive types
-- Variables and constants
-- Operators
+- Conceptos básicos e introducción
+- Tipos primitivos
+- Variables y constantes
+- Operadores
 - Casting
-- Strings
-- Conditionals
-- Data structures
-- Loops
-- Methods
-- Object-oriented programming
-- Exceptions
-- Extra notes
+- Cadenas
+- Condicionales
+- Estructuras de datos
+- Bucles
+- Métodos
+- Programación orientada a objetos
+- Excepciones
+- Notas extra
 
-Detailed notes are available in the [docs](docs) folder.
+Los apuntes detallados están disponibles en la carpeta [docs](docs).
 
-## Technologies
+## Tecnologías
 
 - Java
 - Git
 - Markdown
 
-## Feedback and Contributions
+## Feedback y contribuciones
 
-Suggestions, corrections, and improvements are welcome.
+Las sugerencias, correcciones y mejoras son bienvenidas.
 
-- Open an issue with your feedback
-- Propose changes through a pull request
+- Abre un issue con tu feedback
+- Propón cambios mediante un pull request
 
-## License
+## Licencia
 
-This project is licensed under the MIT License – see the [LICENSE](LICENSE) file for details.
+Este proyecto está licenciado bajo la licencia MIT. Consulta el archivo [LICENSE](LICENSE) para más detalles.
 
-## Acknowledgments
-- Thanks to all the resources and mentors that helped me along the way.
+## Agradecimientos
+- Gracias a todos los recursos y mentores que me ayudaron en el camino.

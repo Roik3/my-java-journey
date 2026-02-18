@@ -1,8 +1,8 @@
-# Source Code Examples
+# Ejemplos de código fuente
 
-This folder contains executable Java examples grouped by topic.
+Esta carpeta contiene ejemplos ejecutables en Java agrupados por tema.
 
-## Structure
+## Estructura
 
 - `examples/00_basics_intro`
 - `examples/01_primitive_types`
@@ -18,16 +18,16 @@ This folder contains executable Java examples grouped by topic.
 - `examples/11_exceptions`
 - `examples/12_extra`
 
-## Run first example
+## Ejecutar el primer ejemplo
 
-From repository root:
+Desde la raíz del repositorio:
 
 ```bash
 javac src/examples/00_basics_intro/HelloWorld.java
 java -cp src/examples/00_basics_intro HelloWorld
 ```
 
-If your Java version is 11+ (single-file run):
+Si tu versión de Java es 11+ (ejecución de archivo único):
 
 ```bash
 java src/examples/00_basics_intro/HelloWorld.java

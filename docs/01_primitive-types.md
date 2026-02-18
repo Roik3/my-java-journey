@@ -1,28 +1,28 @@
-# Primitive Types
+# Tipos primitivos
 
-Java has 8 primitive data types. These are the basic data types built into the Java language.
+Java tiene 8 tipos de datos primitivos. Son los tipos básicos integrados en el lenguaje.
 
-## Numeric Types
+## Tipos numéricos
 
-### Integer Types
-* `byte` → Range: -128 to 127 (8 bits)
-* `short` → Range: -32,768 to 32,767 (16 bits)
-* `int` → Range: -2,147,483,648 to 2,147,483,647 (32 bits) - Most commonly used
-* `long` → Range: -9,223,372,036,854,775,808 to 9,223,372,036,854,775,807 (64 bits)
+### Tipos enteros
+* `byte` → Rango: -128 a 127 (8 bits)
+* `short` → Rango: -32,768 a 32,767 (16 bits)
+* `int` → Rango: -2,147,483,648 a 2,147,483,647 (32 bits) - El más usado
+* `long` → Rango: -9,223,372,036,854,775,808 a 9,223,372,036,854,775,807 (64 bits)
 
-### Floating-Point Types
-* `float` → 32-bit single precision decimal number
-* `double` → 64-bit double precision decimal number (more precision)
+### Tipos de punto flotante
+* `float` → Número decimal de precisión simple (32 bits)
+* `double` → Número decimal de doble precisión (64 bits, más precisión)
 
-## Character Type
-* `char` → Single character enclosed in single quotes `' '`
-  * Example: `char letter = 'A';`
+## Tipo de carácter
+* `char` → Un solo carácter entre comillas simples `' '`
+  * Ejemplo: `char letter = 'A';`
 
-## Boolean Type
-* `boolean` → Only two possible values: `true` or `false`
-  * Example: `boolean isActive = true;`
+## Tipo booleano
+* `boolean` → Solo dos valores posibles: `true` o `false`
+  * Ejemplo: `boolean isActive = true;`
 
-## Example Usage
+## Ejemplo de uso
 ```java
 byte age = 25;
 int population = 1000000;

@@ -1,33 +1,33 @@
-# Operators 
+# Operadores 
 
-## Arithmetic Operators
-* `+` → Addition
-* `-` → Subtraction
-* `*` → Multiplication
-* `/` → Division
-* `%` → Modulo (remainder)
+## Operadores aritméticos
+* `+` → Suma
+* `-` → Resta
+* `*` → Multiplicación
+* `/` → División
+* `%` → Módulo (resto)
 
-### Example
+### Ejemplo
 ```java
 int a = 10, b = 3;
 System.out.println(a + b);  // 13
 System.out.println(a - b);  // 7
 System.out.println(a * b);  // 30
-System.out.println(a / b);  // 3 (integer division)
-System.out.println(a % b);  // 1 (remainder)
+System.out.println(a / b);  // 3 (división entera)
+System.out.println(a % b);  // 1 (resto)
 ```
 
 ---
 
-## Assignment Operators
-* `=` → Assigns value
-* `+=` → Add and assign (x += 5 is same as x = x + 5)
-* `-=` → Subtract and assign
-* `*=` → Multiply and assign
-* `/=` → Divide and assign
-* `%=` → Modulo and assign
+## Operadores de asignación
+* `=` → Asigna un valor
+* `+=` → Suma y asigna (x += 5 es igual a x = x + 5)
+* `-=` → Resta y asigna
+* `*=` → Multiplica y asigna
+* `/=` → Divide y asigna
+* `%=` → Módulo y asigna
 
-### Example
+### Ejemplo
 ```java
 int x = 10;
 x += 5;  // x = 15
@@ -39,15 +39,15 @@ x %= 4;  // x = 2
 
 ---
 
-## Comparison Operators
-* `==` → Equal to
-* `!=` → Not equal to
-* `>` → Greater than
-* `<` → Less than
-* `>=` → Greater than or equal to
-* `<=` → Less than or equal to
+## Operadores de comparación
+* `==` → Igual a
+* `!=` → Distinto de
+* `>` → Mayor que
+* `<` → Menor que
+* `>=` → Mayor o igual que
+* `<=` → Menor o igual que
 
-### Example
+### Ejemplo
 ```java
 int a = 5, b = 10;
 System.out.println(a == b);  // false
@@ -60,44 +60,44 @@ System.out.println(b <= 10); // true
 
 ---
 
-## Logical Operators
-* `&&` → Logical AND (both conditions must be true)
-* `||` → Logical OR (at least one condition must be true)
-* `!` → Logical NOT (inverts the boolean value)
+## Operadores lógicos
+* `&&` → AND lógico (ambas condiciones deben ser verdaderas)
+* `||` → OR lógico (al menos una condición debe ser verdadera)
+* `!` → NOT lógico (invierte el valor booleano)
 
-### Example
+### Ejemplo
 ```java
-boolean isAdult = true;
-boolean hasLicense = false;
+boolean esAdulto = true;
+boolean tieneLicencia = false;
 
-System.out.println(isAdult && hasLicense);  // false
-System.out.println(isAdult || hasLicense);  // true
-System.out.println(!isAdult);               // false
+System.out.println(esAdulto && tieneLicencia);  // false
+System.out.println(esAdulto || tieneLicencia);  // true
+System.out.println(!esAdulto);                  // false
 ```
 
 ---
 
-## Increment/Decrement Operators
-* `++` → Increment by 1
-* `--` → Decrement by 1
+## Operadores de incremento/decremento
+* `++` → Incrementa en 1
+* `--` → Decrementa en 1
 
-### Example
+### Ejemplo
 ```java
 int x = 5;
-x++;  // x = 6 (post-increment)
-++x;  // x = 7 (pre-increment)
-x--;  // x = 6 (post-decrement)
---x;  // x = 5 (pre-decrement)
+x++;  // x = 6 (post-incremento)
+++x;  // x = 7 (pre-incremento)
+x--;  // x = 6 (post-decremento)
+--x;  // x = 5 (pre-decremento)
 ```
 
 ---
 
-## Ternary Operator
+## Operador ternario
 * `condition ? valueIfTrue : valueIfFalse`
 
-### Example
+### Ejemplo
 ```java
 int age = 18;
-String status = (age >= 18) ? "Adult" : "Minor";
-System.out.println(status);  // Adult
+String status = (age >= 18) ? "Adulto" : "Menor";
+System.out.println(status);  // Adulto
 ```

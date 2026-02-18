@@ -1,16 +1,16 @@
-Encapsulation
+Encapsulación
 
-Inheritance
+Herencia
 
-Polymorphism
+Polimorfismo
 
-Abstraction
+Abstracción
 
 Interfaces
 
-Abstract classes
+Clases abstractas
 
-Override
+Sobrescritura (override)
 
 toString()
 

@@ -1,55 +1,55 @@
-# Java Basics - Introduction
+# Fundamentos de Java - Introducción
 
-## Comments
+## Comentarios
 
-We can comment code using `//` for single-line comments or `/* */` for block comments.
+Podemos comentar código usando `//` para comentarios de una sola línea o `/* */` para comentarios en bloque.
 
-**Examples:**
+**Ejemplos:**
 ```java
-// This is a single-line comment
-int x = 5; // inline comment
+// Esto es un comentario de una sola línea
+int x = 5; // comentario en línea
 
-/* This is a 
-   multi-line comment */
+/* Esto es un
+   comentario de varias líneas */
 ```
 
-## Print to Terminal
+## Imprimir en terminal
 
-Use `System.out.print()` to display output without a newline, or `System.out.println()` for output with a newline.
+Usa `System.out.print()` para mostrar salida sin salto de línea, o `System.out.println()` para salida con salto de línea.
 
-**Examples:**
+**Ejemplos:**
 ```java
-System.out.print("Hello"); // prints without newline
-System.out.println("World"); // prints with newline
-System.out.println("Hello World"); // most common
+System.out.print("Hola"); // imprime sin salto de línea
+System.out.println("Mundo"); // imprime con salto de línea
+System.out.println("Hola Mundo"); // lo más común
 ```
 
-## Semicolons (;)
+## Punto y coma (;)
 
-In Java, **every statement must end with a semicolon** (`;`).
+En Java, **cada sentencia debe terminar con punto y coma** (`;`).
 
-**Statements that require `;`:**
+**Sentencias que requieren `;`:**
 ```java
 int x = 10;
 String name = "John";
-System.out.println("Hello");
+System.out.println("Hola");
 return x;
 ```
 
-**Exceptions (NO semicolon needed):**
-- Class declarations: `public class MyClass {`
-- Method declarations: `public void myMethod() {`
-- Control structures: `if (condition) {`, `for (int i = 0; i < 10; i++) {`
-- Closing braces: `}`
+**Excepciones (NO necesita punto y coma):**
+- Declaraciones de clase: `public class MyClass {`
+- Declaraciones de método: `public void myMethod() {`
+- Estructuras de control: `if (condition) {`, `for (int i = 0; i < 10; i++) {`
+- Llaves de cierre: `}`
 
-**Example:**
+**Ejemplo:**
 ```java
-public class Example {           // No semicolon
-    public static void main(String[] args) {  // No semicolon
-        int number = 5;           // Semicolon required
-        if (number > 0) {         // No semicolon
-            System.out.println("Positive");  // Semicolon required
-        }                         // No semicolon
+public class Ejemplo {           // Sin punto y coma
+    public static void main(String[] args) {  // Sin punto y coma
+        int number = 5;           // Punto y coma obligatorio
+        if (number > 0) {         // Sin punto y coma
+            System.out.println("Positivo");  // Punto y coma obligatorio
+        }                         // Sin punto y coma
     }
 }
 ```
