@@ -1,5 +1,16 @@
 # Fundamentos de Java - Introducción
 
+## Método main
+
+Todo programa en Java empieza ejecutándose en el método `main`.
+**Ejemplos:**
+```java
+public static void main(String[] args) { 
+        System.out.println("Hola Mundo!");
+        
+    }
+```
+
 ## Comentarios
 
 Podemos comentar código usando `//` para comentarios de una sola línea o `/* */` para comentarios en bloque.
@@ -36,7 +47,7 @@ System.out.println("Hola");
 return x;
 ```
 
-**Excepciones (NO necesita punto y coma):**
+**Excepciones (NO necesitan punto y coma):**
 - Declaraciones de clase: `public class MyClass {`
 - Declaraciones de método: `public void myMethod() {`
 - Estructuras de control: `if (condition) {`, `for (int i = 0; i < 10; i++) {`
