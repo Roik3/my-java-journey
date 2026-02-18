@@ -1,0 +1,13 @@
+{
+  "editor.tabCompletion": "on",
+  "editor.snippetSuggestions": "top",
+  "java.completion.postfix.enabled": true,
+  "[java]": {
+    "editor.suggest.snippetsPreventQuickSuggestions": false,
+    "editor.quickSuggestions": {
+      "other": true,
+      "comments": false,
+      "strings": true
+    }
+  }
+}
