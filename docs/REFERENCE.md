@@ -9,6 +9,7 @@ La estructura general y el orden de los temas están inspirados en el curso “H
 
 También se han utilizado como guía:
 
-- Documentación oficial de Java
+- Documentación oficial de Java: https://docs.oracle.com/java/technologies/javase-documentation.html
+
 - Materiales del curso de mis estudios
 - Diversos recursos educativos y tutoriales
