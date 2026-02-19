@@ -10,7 +10,7 @@
 6. [Cadenas](05_strings.md)
 7. [Condicionales (if, switch)](06_conditionals.md)
 8. [Estructuras de datos (arrays, collections)](07_data-structures.md)
-9. [Bucles (for, while, do-while)](08_loops.md)
+9. [Bucles (for, while, do-while)](08_bucles.md)
 10. [Métodos y funciones](09_methods.md)
 11. [Programación orientada a objetos (POO)](10_oop.md)
 12. [Manejo de excepciones](11_exceptions.md)
