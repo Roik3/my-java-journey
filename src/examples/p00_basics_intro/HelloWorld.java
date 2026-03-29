@@ -7,7 +7,7 @@ public class HelloWorld {
     */
     public static void main(String[] args) {
         // Usamos System.out.println() para imprimir cosas por la terminal.
-        System.out.println("¡Hola, viaje en Java!");
-        System.out.println("El primer ejemplo ejecutable está funcionando ✅");
+        System.out.println("¡Hello World!");
+        
     }
 }
