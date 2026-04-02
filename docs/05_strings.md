@@ -1,11 +1,11 @@
 # String
 ## Definición
-Podemos definir 'String' como una ***concatenación*** de carácteres.
+Podemos definir 'String' como una ***concatenación*** de caracteres.
 String es una clase. Por lo tanto se puede instanciar.
 
 ## Ejemplo
 ```java
-System.out.println('c' + 'a' + 's' + 'a');
+System.out.println("c" + "a" + "s" + "a");
 
 String var = "casa";
 System.out.println(var);
@@ -14,7 +14,7 @@ System.out.println(var);
 ## Métodos básicos
 + Concatenación
 ```java
-String name = "Jonh";
+String name = "John";
 String lastName = "Doe";
 System.out.println(name + " " + lastName); // Se pone un espacio entre comillas para añadir el espacio entre Strings
 ```
@@ -22,7 +22,7 @@ System.out.println(name + " " + lastName); // Se pone un espacio entre comillas 
 ```java
 System.out.println(name.length()); // Devuelve la longitud del String
 ```
-+ chartAt()
++ charAt()
 ```java
 System.out.println(name.charAt(1)); // Devuelve el caracter en la posicion 1
 ```
