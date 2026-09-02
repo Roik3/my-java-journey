@@ -1,5 +1,10 @@
 # Fundamentos de Java - Índice
+Fuentes confiables #java #Course
 
+- Documentación oficial.
+    - [https://dev.java/](https://dev.java/)
+    - [https://docs.oracle.com/en/java/](https://docs.oracle.com/en/java/)
+    - Guía de estilo: [https://google.github.io/styleguide/javaguide.html](https://google.github.io/styleguide/javaguide.html)
 ## Tabla de contenidos
 
 1. [Primeros pasos](00_basics-intro.md)
